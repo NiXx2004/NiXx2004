@@ -41,15 +41,6 @@
 
 ---
 
-### GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NiXx2004&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=NiXx2004&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</div>
-
----
-
 ### Contribution Graph
 
 <picture>
